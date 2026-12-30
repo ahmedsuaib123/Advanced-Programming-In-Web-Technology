@@ -18,12 +18,12 @@ export type Student = {
 }
 
 const s1: Student = {
-    name: "Raihan Kabir",
-    id: "2210451",
+    name: "Suaib Ahmmed Nafees",
+    id: "23-50723-1",
     avatar: "https://i.pravatar.cc/150?img=11",
-    gpa: 3.85,
+    gpa: 3.75,
     major: "Computer Science",
-    credits: 102,
+    credits: 132,
     courses: [
         { courseName: "React", color: "#0f766e" },
         { courseName: "Operating Systems", color: "#2563eb" },
@@ -33,7 +33,7 @@ const s1: Student = {
 
 const s2: Student = {
     name: "Nusrat Jahan",
-    id: "2210872",
+    id: "22-51087-2",
     avatar: "https://i.pravatar.cc/150?img=45",
     gpa: 3.6,
     major: "Software Engineering",
@@ -45,8 +45,8 @@ const s2: Student = {
 }
 
 const s3: Student = {
-    name: "Tanvir Ahmed",
-    id: "2311034",
+    name: "Rakib Hasan",
+    id: "23-51103-1",
     avatar: "https://i.pravatar.cc/150?img=33",
     gpa: 3.15,
     major: "Data Science",
@@ -60,7 +60,7 @@ const s3: Student = {
 
 const s4: Student = {
     name: "Mim Akter",
-    id: "2311290",
+    id: "23-50112-1",
     avatar: "https://i.pravatar.cc/150?img=26",
     gpa: 3.45,
     major: "Information Systems",
